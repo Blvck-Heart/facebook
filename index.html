@@ -3,10 +3,53 @@
   <head>
     <title>FaceBook</title>
     <style>
+        * {
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
         div {
             display: flex;
+            background-color: lightblue;
         }
 
+        section {
+            margin-right: 450px;
+        }
+
+        section h1 {
+            font-size: 16px;
+        }
+
+        form 
+
+        input {
+            border: 1px solid black;
+            border-radius: 4px;
+            padding: 10px;
+            margin-bottom: 10px;
+            width: 400px;
+        }
+
+        .n {
+            width: 150px;
+
+        }
+
+        #bd {
+            font-weight: bold;
+        }
+
+        #date {
+            width: 130px;
+        }
+
+        button {
+            padding: 20px;
+            background-color: lightgreen;
+            border: none;
+            border-radius: 4px;
+            color: white;
+            width: 190px;
+        }
     </style>
   </head>
   <body>
@@ -21,15 +64,15 @@
           <h1>Sign Up for Facebook</h1>
           <p>It's free and always wil be</p>
 
-          <input type="text" name="firstName" placeholder="First Name" />
-          <input type="text" name="lastName" placeholder="Last Name" /> <br>
-          <input type="email" name="email" placeholder="Your Email" />
-          <input type="email" name="email" placeholder="Re-enter Email" />
+          <input type="text" name="firstName" placeholder="First Name" class="n" />
+          <input type="text" name="lastName" placeholder="Last Name" class="n"/> <br>
+          <input type="email" name="email" placeholder="Your Email" /> <br>
+          <input type="email" name="email" placeholder="Re-enter Email" /> <br>
           <input type="password" name="password" placeholder="New Password" />
 
-          <p>Birthday</p>
-          <input type="date" name="" id="" />
-          <span>Why ...</span>
+          <p id="bd">Birthday</p>
+          <input type="date" name="" id="date" />
+          <span>Why ...</span> <br>
 
           <input type="radio" name="gender" />
           <label for="female">Female</label>
